@@ -1,0 +1,5 @@
+{
+  "name": "PontoAI - Extrator de Espelhos de Ponto",
+  "description": "Ferramenta de OCR inteligente para converter folhas de ponto em CSV formatado para o PJe-Calc.",
+  "requestFramePermissions": []
+}
